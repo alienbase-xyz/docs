@@ -60,7 +60,7 @@ CoinMarketCap is the slowest and strictest of the major listing sites. Submit vi
 
 Listings make you visible. Trust signals make people trade. The high-impact ones:
 
-- **Lock or burn LP.** Lock via Gempad, Team Finance, etc., or hard-burn by sending LP to `0x000000000000000000000000000000000000dEaD`.
+- **Lock or burn LP.** Lock it with a locker you have [checked first](token-generator/faq.md#how-do-i-lock-my-lp-tokens), or hard-burn by sending LP to `0x000000000000000000000000000000000000dEaD`.
 - **Renounce ownership** if your token is Mintable or Tax. (Don't renounce if you actually need to keep tweaking parameters — this is a one-way action.)
 - **Verify your contract** on Basescan. (Token Generator does this automatically.)
 - **Public socials** with consistent branding across X, Telegram, Discord, the project website, and Basescan metadata.
