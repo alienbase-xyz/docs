@@ -46,7 +46,13 @@ You can only create V3 pools with non-tax tokens, so just Simple, Mintable, and 
 
 #### How do I lock my LP tokens?
 
-You can lock your LP token on https://gempad.app or other apps including Team Finance, Floki Locker, and many others. By locking your LP tokens, you can create trust with your community as it's a way to prevent rug pulls.
+By locking your LP tokens, you can create trust with your community as it's a way to prevent rug pulls. You do it with a locker: an outside service whose contract holds your LP tokens until a date you set.
+
+Your liquidity is then only as safe as that contract. In December 2024, an attacker took locked LP tokens out of [GemPad's locker](https://medium.com/@thegempad/gempad-lockv2-exploit-20eb75930eb8) on four networks, Base included, although GemPad says the contract had been audited by two firms. So we don't recommend a particular service. Before you use one, look up its audits and any past incidents, and try it with a small amount first.
+
+This is for V2 pools, where you get LP tokens. A V3 position is an NFT: use only a locker that says it supports Alien Base V3 positions.
+
+You can also burn the LP tokens by sending them to 0x000000000000000000000000000000000000dEaD. That needs no outside service, but it is permanent: nobody can ever take out that liquidity, or the trading fees it earns.
 
 #### How do I make a farm with my token?
 

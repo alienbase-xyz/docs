@@ -64,7 +64,7 @@ Within a couple of minutes the token will appear on DexScreener, GeckoTerminal, 
 The token is live but illiquid. Typical next steps:
 
 1. **Create a liquidity pool.** **New position** on [app.alienbase.xyz/vaults](https://app.alienbase.xyz/vaults) → V2 (full-range, simplest) or V3 (concentrated).
-2. **Lock or burn LP** to signal trust to early traders. (You can use Gempad, Team Finance, or burn to `0x…dEaD` for a hard burn.)
+2. **Lock or burn LP** to signal trust to early traders. (Use a locker you have [checked first](faq.md#how-do-i-lock-my-lp-tokens), or send the LP to `0x…dEaD` for a hard burn.)
 3. **Add token info on Basescan.** Logo, website, socials. Many other sites (DexScreener, MetaMask, GeckoTerminal) pick this up automatically.
 4. **Renounce ownership** if applicable. For Mintable and Tax templates this is a strong trust signal once you're done configuring.
 
