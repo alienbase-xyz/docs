@@ -48,7 +48,7 @@ You can only create V3 pools with non-tax tokens, so just Simple, Mintable, and 
 
 By locking your LP tokens, you can create trust with your community as it's a way to prevent rug pulls. You do it with a locker: an outside service whose contract holds your LP tokens until a date you set.
 
-Your liquidity is then only as safe as that contract, and lockers have been hacked. In December 2024, an attacker took locked LP tokens out of [GemPad's locker](https://medium.com/@thegempad/gempad-lockv2-exploit-20eb75930eb8), Base included. We don't recommend a particular service. Before you use one, check that the contract you will use is audited, look for past incidents, and try it with a small amount first.
+Your liquidity is then only as safe as that contract, and lockers have been hacked. In December 2024, an attacker took locked LP tokens out of [GemPad's locker](https://medium.com/@thegempad/gempad-lockv2-exploit-20eb75930eb8) on four networks, Base included. We don't recommend a particular service. Before you use one, check that the contract you will use is audited, look for past incidents, and try it with a small amount first.
 
 Burning the LP tokens instead, by sending them to 0x000000000000000000000000000000000000dEaD, needs no outside service. It is permanent: you can never take that liquidity out again.
 
