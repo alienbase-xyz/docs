@@ -27,7 +27,7 @@ The trade-off: Epsilon Router orders are executed by the Matcher at market route
 ## If you still have open Carbon orders
 
 - Open orders remain visible in your **Dashboard**.
-- Funds stay in the CarbonController contract ([`0xe376…716e`](https://basescan.org/address/0xe3763886bf91d5466b416b37fdf2b6337897716e)) — non-custodial, withdrawable at any time.
+- Funds stay in the CarbonController contract ([`0x0D6E…15D0`](https://basescan.org/address/0x0D6E297A73016b437CaAE65BFe32c59803B215D0)) — non-custodial, withdrawable at any time.
 - A legacy interface for managing (or creating) Carbon orders may be made available; check the Discord announcements. <!-- TODO:USER confirm whether the legacy Carbon UI link ships, and add the URL -->
 
 ## See also

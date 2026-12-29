@@ -95,7 +95,7 @@ For unchanged-core forks, the upstream auditor's findings transfer. We list what
   * [PeckShield — Carbon v1.0](https://github.com/alienbase-xyz/carbon-contracts/blob/dev/docs/audits/PeckShield-Audit-Report-Bancor-Carbon-v1.0.pdf)
   * [PeckShield — CarbonVortex v1.0.1](https://github.com/alienbase-xyz/carbon-contracts/blob/dev/docs/audits/PeckShield-Audit-Report-Bancor-CarbonVortex-v1.0.1.pdf)
   * [ChainSecurity — Carbon](https://github.com/alienbase-xyz/carbon-contracts/blob/dev/docs/audits/ChainSecurity_Carbon_Audit_Report.pdf)
-* **Coverage on Alien Base:** the CarbonController at `0xe3763886…716e` (deployed Aug 12, 2024) and the Voucher proxy at `0x2f3b0d35…2dc9` ("CARBON-STRAT" NFT) are the unchanged Bancor implementation. Alien Base did not modify these contracts. Carbon order creation is [deprecated](archive/carbon-orders.md) as of July 2026, but the contracts remain live and existing orders stay withdrawable.
+* **Coverage on Alien Base:** the CarbonController at `0x0D6E297A…15D0` (its code at `0xe3763886…716e`, deployed Aug 12, 2024) and the Voucher proxy at `0x2f3b0d35…2dc9` ("CARBON-STRAT" NFT) are the unchanged Bancor implementation. Alien Base did not modify these contracts. Carbon order creation is [deprecated](archive/carbon-orders.md) as of July 2026, but the contracts remain live and existing orders stay withdrawable.
 
 ### Camelot xGRAIL — esALB / EsToken family
 

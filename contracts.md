@@ -132,7 +132,8 @@ A direct integration of Bancor's Carbon protocol — Alien Base was the first DE
 
 | Component                                                                 | Address                                                                                                                 | Status                           | Owner |
 | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------- | ----- |
-| `CarbonController`                                                        | [`0xe3763886bf91d5466b416b37fdf2b6337897716e`](https://basescan.org/address/0xe3763886bf91d5466b416b37fdf2b6337897716e) | Live (deprecated for new orders) | —     |
+| `CarbonController` proxy, holds the orders and funds                      | [`0x0D6E297A73016b437CaAE65BFe32c59803B215D0`](https://basescan.org/address/0x0D6E297A73016b437CaAE65BFe32c59803B215D0) | Live (deprecated for new orders) | —     |
+| `CarbonController` (impl)                                                 | [`0xe3763886bf91d5466b416b37fdf2b6337897716e`](https://basescan.org/address/0xe3763886bf91d5466b416b37fdf2b6337897716e) | Live (deprecated for new orders) | —     |
 | `Voucher` (impl)                                                          | [`0x8377244a3521ff658e008df0dd40b50ca3ce534c`](https://basescan.org/address/0x8377244a3521ff658e008df0dd40b50ca3ce534c) | Live (deprecated for new orders) | —     |
 | `Voucher` proxy ("Carbon Automated Trading Strategy" NFT, `CARBON-STRAT`) | [`0x2f3b0d35830b921fe7fcd08401c6cbbe29a72dc9`](https://basescan.org/address/0x2f3b0d35830b921fe7fcd08401c6cbbe29a72dc9) | Live (deprecated for new orders) | —     |
 
