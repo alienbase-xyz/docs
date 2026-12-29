@@ -22,8 +22,8 @@ Area 51 has been **rebranded internally** as the umbrella name for Alien Base's 
 
 For verification purposes — these contracts are still on-chain but no longer surfaced in the dApp:
 
-* **Factory:** [`0xa0F4f3b13f5eE9b56cca59cB4F7CDd0b40fE9c50`](https://basescan.org/address/0xa0F4f3b13f5eE9b56cca59cB4F7CDd0b40fE9c50)
-* **Router:** [`0xfa1AcA9d83fc6B4d6BCAC56de1ECd1c5b83AC110`](https://basescan.org/address/0xfa1AcA9d83fc6B4d6BCAC56de1ECd1c5b83AC110)
+* **Factory:** [`0x2d5dd5fa7B8a1BFBDbB0916B42280208Ee6DE51e`](https://basescan.org/address/0x2d5dd5fa7B8a1BFBDbB0916B42280208Ee6DE51e)
+* **Router:** [`0x3485F8E155973cC247CBEa9E77C0dBBB4BBb79E7`](https://basescan.org/address/0x3485F8E155973cC247CBEa9E77C0dBBB4BBb79E7)
 * **Farm:** see [Contracts — Deprecated section](../reference/contracts.md)
 
 > Note: a previous version of these docs listed a different address for the Area 51 Router. Community PR #9 (UserIzanagi) flagged the mismatch; the address above is the verified one.
@@ -34,7 +34,7 @@ The Area 51 Factory `feeToSetter` is still controlled by a single team EOA (`0xa
 
 The contracts remain on-chain and remain functional. To withdraw:
 
-1. Note your LP token address from the [Area 51 Factory's pairs](https://basescan.org/address/0xa0F4f3b13f5eE9b56cca59cB4F7CDd0b40fE9c50).
+1. Note your LP token address from the [Area 51 Factory's pairs](https://basescan.org/address/0x2d5dd5fa7B8a1BFBDbB0916B42280208Ee6DE51e).
 2. Call `removeLiquidity(...)` on the Area 51 Router directly via Basescan's "Write Contract" tab.
 3. Or, if your LP is staked in the Area 51 Farm: `withdraw(pid, amount)` first, then remove liquidity.
 
