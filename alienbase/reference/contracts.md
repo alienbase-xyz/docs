@@ -116,7 +116,6 @@ Multi-year vesting for team and DAO contributors authorized by [AIP-4](https://s
 | Component                                  | Address                                                                                                                                                                                                                                          | Status     | Owner |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ----- |
 | `VestingFactory`                           | [`0x77ec0394e4edea1997bdb1919bb354d880faed84`](https://basescan.org/address/0x77ec0394e4edea1997bdb1919bb354d880faed84), [`0xf61cc1aedd072784d8f133ba9409c538cfc9453d`](https://basescan.org/address/0xf61cc1aedd072784d8f133ba9409c538cfc9453d) | Active     | —     |
-| `TokenLock` (legacy launch-time team lock) | [`0x329EfD924d39d7916023517B2B3C928ddDBF8b0c`](https://basescan.org/address/0x329EfD924d39d7916023517B2B3C928ddDBF8b0c)                                                                                                                          | Historical | —     |
 
 ## Epsilon Router (orders)
 
