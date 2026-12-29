@@ -22,7 +22,7 @@ It launched as one of several attempts to specialize liquidity for tightly-pegge
 
 ## Contracts
 
-The Saddle-style `SwapFlashLoan` pool contract is at [`0x927860…bb27`](https://basescan.org/address/0x927860797d8CC9b94e3FdC6F1a4a3C42aDfFbb27) — see the [Contracts — Deprecated section](../reference/contracts.md#deprecated--historical).
+The Saddle-style `SwapFlashLoan` pool contract is at [`0x927860…Bb27`](https://basescan.org/address/0x927860797d07b1C46fbBe7f6f73D45C7E1BFBb27) — see the [Contracts — Deprecated section](../reference/contracts.md#deprecated--historical).
 
 ## If you have funds in StableSwap
 
